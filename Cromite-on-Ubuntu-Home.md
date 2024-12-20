@@ -1,1 +1,0 @@
-Welcome to Cromite on Ubuntu!
